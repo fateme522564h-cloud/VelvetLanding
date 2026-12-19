@@ -1,0 +1,105 @@
+{
+    "admin": {
+        "username": "fateme-92",
+        "password": "$2y$10$KuoiKWqq9H523zfEB635IepxYQP4CFfYSqyD28vO6GSNBmXGnhbm.",
+        "name": "fateme hosseini",
+        "email": "fsydhsyny583@gmail.com"
+    },
+    "profile": {
+        "name": "",
+        "job_title": "",
+        "description": "",
+        "image": ""
+    },
+    "hero": {
+        "title": "عسلللل",
+        "subtitle": "بلاتنمالبیس",
+        "button_text": "مشاهده نمونه کارها",
+        "button_link": "#portfolio",
+        "image": "98294c1cfdab261bbee22436d50eb552.jpg"
+    },
+    "settings": {
+        "site_name": "Velvet Landing",
+        "direction": "rtl",
+        "theme": "editorial"
+    },
+    "services": [
+        {
+            "title": "ئدذرزطظالبزط",
+            "description": "تالبیسش",
+            "image": "6693c36a89f375966403aa5a53b12d89.jpg",
+            "id": "d36e0e985a0f45f5"
+        },
+        {
+            "title": "تالبیسالبیس",
+            "description": "البقفلبیس",
+            "id": "9599413c93ce9941",
+            "image": "690406c5248b8bdda3042bea90746e7d.jpg"
+        }
+    ],
+    "portfolio": [],
+    "testimonials": [],
+    "social_links": {
+        "instagram": "",
+        "telegram": "ذرز",
+        "linkedin": "",
+        "website": ""
+    },
+    "contact": {
+        "phone": "",
+        "email": "fsydhsyny583@gmail.com",
+        "address": "اذرزطظ"
+    },
+    "seller": {
+        "name": "ذدئئدذرز",
+        "job_title": "البیدذرزس",
+        "description": "ئدذرزتالبزطهعغلرذدئهیطزرذدئوطزرذدئو.لذ لر غتد لرز",
+        "image": "9f86ed600d3acf7ba79fa40b8ce85e68.jpg"
+    },
+    "products": [
+        {
+            "title": "البیسخ",
+            "category": "دالبیس",
+            "description": "مهعغفبرذدئ",
+            "price": "2345",
+            "stock": "عغفقث",
+            "image": "0787471b4309a0e098b12800b63a6a91.jpg",
+            "id": "2b8423e3d62e7389"
+        },
+        {
+            "title": "ئدذرزطظتال",
+            "category": "البی",
+            "description": "البیس",
+            "price": "6543",
+            "stock": "البی",
+            "image": "0d6061d2a93c0e763824b78479fad147.jpg",
+            "id": "1f0427a637dfe51c"
+        },
+        {
+            "title": "ئدذرزط",
+            "category": "تاذلرزط345678",
+            "description": "تالبی",
+            "price": "6543نتالب",
+            "stock": "تالبی",
+            "image": "5c547b1e675e8f67db175aca99ba7123.jpg",
+            "id": "83a9e6469d068955"
+        },
+        {
+            "title": "تالبی",
+            "category": "البیسش3",
+            "description": "البیسش",
+            "price": "3456",
+            "stock": "تالبیس",
+            "image": "4728e0cd20a1c05cd597911da716d6fb.jpg",
+            "id": "e4328c577b583102"
+        }
+    ],
+    "features": [
+        {
+            "title": "البیس",
+            "description": "البیس",
+            "icon": "تالبی",
+            "id": "8667ee456aaeea9f"
+        }
+    ]
+}

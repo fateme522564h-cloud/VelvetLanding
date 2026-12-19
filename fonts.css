@@ -1,0 +1,26 @@
+
+/* =========================================
+   VELVET LANDING - FONTS
+========================================= */
+
+:root {
+    --site-font: "Vazirmatn", Tahoma, sans-serif;
+    --site-font-heading: Georgia, "Times New Roman", serif;
+}
+
+html,
+body,
+button,
+input,
+textarea,
+select {
+    font-family: var(--site-font);
+}
+
+h1,
+h2,
+h3,
+.site-logo,
+.footer-logo {
+    font-family: var(--site-font-heading);
+}
